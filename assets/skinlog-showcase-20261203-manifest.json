@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Skinlog at 6f80ca0 (17 Nov 2026), local single-user version with an empty database and one typed sample label",
+ "files": {
+  "skinlog-feature-1-20261203.png": {
+   "bytes": 463847,
+   "sha256": "2c618cc3b8d26ac1fd1804f6d97f3d627ad5ae505bf21cb46ec81cb37c99ff79"
+  },
+  "skinlog-feature-2-20261203.png": {
+   "bytes": 381638,
+   "sha256": "35f870f50d6d0d4acf7506d299646c80ee16c9cf2941287690bda23a97c46c11"
+  },
+  "skinlog-feature-3-20261203.png": {
+   "bytes": 391028,
+   "sha256": "d4efc1cea9f35613eaed78bcc63e0d99932e0698193c67a4577b4a698e9b9dbe"
+  },
+  "skinlog-film-20261203-9x16.mp4": {
+   "bytes": 8520175,
+   "sha256": "088133f6dde9c7c7e8a9480e47a5e5f65f4644b9645dcf08823d11186b82f66e"
+  },
+  "skinlog-film-20261203.mp4": {
+   "bytes": 7876621,
+   "sha256": "2d603979c7114a2407292cb5ea2feb91215220e4d399a90919691c6f3ea6ae12"
+  },
+  "skinlog-hero-20261203.png": {
+   "bytes": 204076,
+   "sha256": "81593471c4f1ff3c967bce334e47aa0225a86766df4bcfc582708153f9f484ad"
+  },
+  "skinlog-poster-20261203.png": {
+   "bytes": 330364,
+   "sha256": "b25aa76530c8a8efed289197ff93fe4f19c70869fa40a6c267d43a9e928afdf5"
+  },
+  "skinlog-teaser-20261203.gif": {
+   "bytes": 2563887,
+   "sha256": "59bf00c42e399675059dec5069b63ce47976d9a30d9c41c44719c8a77dcd48f5"
+  }
+ }
+}
