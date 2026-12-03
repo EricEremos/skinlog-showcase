@@ -15,12 +15,12 @@
    "sha256": "d4efc1cea9f35613eaed78bcc63e0d99932e0698193c67a4577b4a698e9b9dbe"
   },
   "skinlog-film-20261203-9x16.mp4": {
-   "bytes": 8525098,
-   "sha256": "42c1f8c9245e322c860f3495c5e0fdcd7951b1d85371b6a17031d3f8329ae6da"
+   "bytes": 8491179,
+   "sha256": "c915ac5adc7e9cc054fb59eff5a1d1c15489ae586fc70bd5d31e74919168e85b"
   },
   "skinlog-film-20261203.mp4": {
-   "bytes": 7887012,
-   "sha256": "decb1e68d10c59c60b429f4fc38d83198703632d9c780291e0640e065e158f57"
+   "bytes": 7810260,
+   "sha256": "7b0883417ea7ca9ed6a20860d504656aa77a362067d21c31e704a6e25867b8be"
   },
   "skinlog-hero-20261203.png": {
    "bytes": 204076,
@@ -31,8 +31,8 @@
    "sha256": "b25aa76530c8a8efed289197ff93fe4f19c70869fa40a6c267d43a9e928afdf5"
   },
   "skinlog-teaser-20261203.gif": {
-   "bytes": 2622664,
-   "sha256": "fcf686499d5282b944445a3410f4dc532a51ad96251c1a936c2c4ab2ba53a952"
+   "bytes": 2616466,
+   "sha256": "42f07c246a3a5092c31896a0f14c0788681d710c4d9379a48a70c3c335aadf80"
   }
  }
 }
