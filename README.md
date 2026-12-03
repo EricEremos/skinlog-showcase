@@ -24,9 +24,9 @@ The confirmed label keeps the label's order. Save it to your shelf, or log how y
 
 Notes are matched to the allergies and preferences you report, each with why it appears. A fragrance note never predicts your response, and an ingredient missing from the reference is treated as missing information, not as harm.
 
-## Development status
+## Availability
 
-Skinlog is live at [skinlog-daily.pages.dev](https://skinlog-daily.pages.dev). The source code is private.
+Skinlog is live at [skinlog-daily.pages.dev](https://skinlog-daily.pages.dev).
 
 <details>
 <summary>About the film and the pictures</summary>
